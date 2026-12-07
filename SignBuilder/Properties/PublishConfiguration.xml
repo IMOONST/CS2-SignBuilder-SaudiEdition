@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Publish>
 	<!--This edition's own id, assigned on its first publish (2026-11-08). Never put the original Sign Builder id (165726)
 	here: it would try to overwrite Andy Smith's mod.-->
@@ -107,9 +107,13 @@ Options page: interface language, keys, and cleanup of unused sign structures.
 	<Tag Value="Code Mod" />
 	<ExternalLink Type="github" Url="https://github.com/IMOONST/CS2-SignBuilder-SaudiEdition" />
 	<ExternalLink Type="paypal" Url="https://paypal.me/MeshaalFayez" />
-	<ModVersion Value="1.0.0" />
+	<ModVersion Value="1.0.1" />
 	<GameVersion Value="1.6.*" />
 	<ChangeLog>
+1.0.1 - Game update
+
+- Rebuilt and checked for game version 1.6.4.
+
 1.0.0 - First release
 
 - New tools not in the original: sign manager, road pick, "Your Speed" signs, weather-aware LED glow, template packs, spacing controls, language option.
