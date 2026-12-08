@@ -107,9 +107,13 @@ Options page: interface language, keys, and cleanup of unused sign structures.
 	<Tag Value="Code Mod" />
 	<ExternalLink Type="github" Url="https://github.com/IMOONST/CS2-SignBuilder-SaudiEdition" />
 	<ExternalLink Type="paypal" Url="https://paypal.me/MeshaalFayez" />
-	<ModVersion Value="1.0.1" />
-	<GameVersion Value="1.6.*" />
+	<ModVersion Value="1.0.2" />
+	<GameVersion Value="1.7.*" />
 	<ChangeLog>
+1.0.2 - Game update 1.7
+
+- Rebuilt and checked for game version 1.7.0.
+
 1.0.1 - Game update
 
 - Rebuilt and checked for game version 1.6.4.
