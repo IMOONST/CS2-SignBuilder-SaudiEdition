@@ -3,7 +3,7 @@
 	<!--This edition's own id, assigned on its first publish (2026-11-08). Never put the original Sign Builder id (165726)
 	here: it would try to overwrite Andy Smith's mod.-->
 	<ModId Value="166808" />
-	<DisplayName Value="Sign Builder: Saudi Edition" />
+	<DisplayName Value="Sign Builder: Arabic" />
 	<ShortDescription Value="Extended Sign Builder: new tools (sign manager, road pick, live Your Speed signs, weather LED glow), reworked Arabic text, and a Saudi theme with 130+ templates." />
 	<LongDescription>
 # Sign Builder: Saudi Edition
